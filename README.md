@@ -17,7 +17,18 @@ You need a LightSource API key from **Settings → API Keys** in the LightSource
 
 No terminal and no Node.js install needed. Works on macOS and Windows.
 
-1. **Install the extension.** Download [lightsource.mcpb](https://github.com/LightSourceAI/lightsource-claude-plugin/releases/latest/download/lightsource.mcpb) and double-click it, or drag it onto the Claude window. When Claude asks for the **LightSource API key**, paste your key and finish the install. Make sure the extension is turned on.
+1. **Install the extension.** Download [lightsource.mcpb](https://github.com/LightSourceAI/lightsource-claude-plugin/releases/latest/download/lightsource.mcpb) and double-click it, or drag it onto the Claude window. Click **Install**.
+
+   <img src="docs/images/desktop-1-install-extension.png" alt="The LightSource extension's install window, with the Install button marked" width="600">
+
+   When Claude asks for the **LightSource API key**, paste your key and click **Save**.
+
+   <img src="docs/images/desktop-2-enter-api-key.png" alt="The Configure LightSource window, with the API key field and the Save button marked" width="600">
+
+   Make sure the extension is turned on. It then appears under **Your plugins** as **LightSource, Desktop extension**.
+
+   <img src="docs/images/desktop-3-extension-enabled.png" alt="The Your plugins page, with the LightSource desktop extension marked" width="600">
+
 2. **Add the LightSource marketplace.** In the Claude desktop app, open **Customize → Plugins**, choose **Add marketplace**, and enter `https://github.com/LightSourceAI/lightsource-claude-plugin`. Do this in your own settings, not under Organization settings.
 3. **Install the plugin.** In the marketplace, install **lightsource**.
 4. **Check that it works.** In a new Cowork conversation, send `/lightsource:whoami`. It shows your LightSource user and team.
@@ -44,7 +55,19 @@ Needs Node.js 18 or newer (`node --version`).
 /plugin install lightsource@lightsource-claude
 ```
 
-Then run `/plugin`, select **lightsource**, choose **Configure options**, and enter your key as **LightSource API key**. It's stored in your OS keychain. Run `/reload-plugins` and send `/lightsource:whoami` to check.
+Then run `/plugin`, and on the **Installed** tab select **lightsource**.
+
+<img src="docs/images/claude-code-1-plugin-list.png" alt="The Installed tab of /plugin, with the lightsource plugin marked" width="600">
+
+Choose **Configure options**.
+
+<img src="docs/images/claude-code-2-configure-options.png" alt="The lightsource plugin's page, with Configure options marked" width="600">
+
+Select **LightSource API key**, paste your key, and choose **Save**. The key is stored in your OS keychain.
+
+<img src="docs/images/claude-code-3-enter-api-key.png" alt="The Configure lightsource screen, with the API key field and Save marked" width="600">
+
+Run `/reload-plugins` and send `/lightsource:whoami` to check.
 
 Instead of the plugin option, you can set `LIGHTSOURCE_API_KEY` in the environment, or put `{"api_key": "..."}` in `~/.config/lightsource/credentials.json`. The server checks the environment and plugin option first, then the file.
 
