@@ -1,0 +1,65 @@
+{
+  "manifest_version": "0.3",
+  "name": "lightsource",
+  "display_name": "LightSource",
+  "version": "1.0.0",
+  "description": "Connects Claude to your LightSource account, so the LightSource plugin can run sourcing workflows in the Claude desktop app.",
+  "long_description": "Runs the LightSource MCP server on your computer with the Claude desktop app's built-in Node. Your API key is stored in your OS keychain and sent only to the LightSource API, never to Claude.",
+  "author": {
+    "name": "LightSource AI",
+    "email": "support@lightsource.ai",
+    "url": "https://www.lightsource.ai"
+  },
+  "homepage": "https://www.lightsource.ai",
+  "support": "mailto:support@lightsource.ai",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ],
+      "env": {
+        "LIGHTSOURCE_API_KEY": "${user_config.api_key}",
+        "LIGHTSOURCE_MCP_HOST": "desktop-extension"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "graphql_request",
+      "description": "Run a GraphQL query or mutation against the LightSource API as your user."
+    },
+    {
+      "name": "upload_file",
+      "description": "Upload a file from your computer to LightSource, for attaching to parts or AI ingestion."
+    },
+    {
+      "name": "credential_status",
+      "description": "Report whether an API key was found and where it came from, without revealing it."
+    }
+  ],
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "LightSource API key",
+      "description": "Create one in the LightSource app under Settings -> API Keys. It is stored in your OS keychain.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  },
+  "privacy_policies": [
+    "https://www.lightsource.ai/privacy-policy"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "lightsource",
+  "description": "Automate sourcing workflows on the LightSource platform",
+  "version": "1.0.0",
+  "author": {
+    "name": "LightSource AI",
+    "email": "support@lightsource.ai"
+  },
+  "mcpServers": {
+    "lightsource": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp-server/index.js"
+      ],
+      "env": {
+        "LIGHTSOURCE_API_KEY": "${user_config.api_key}"
+      }
+    }
+  },
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "LightSource API key",
+      "description": "Claude Code only. From Settings -> API Keys in the LightSource app; stored in your OS keychain. Leave blank to use ~/.config/lightsource/credentials.json instead. In the Claude desktop app, enter the key in the LightSource extension instead.",
+      "sensitive": true
+    }
+  }
+}

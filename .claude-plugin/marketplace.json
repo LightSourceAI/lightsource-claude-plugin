@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "lightsource-claude",
+  "description": "LightSource plugins for Claude — automate sourcing workflows via the GraphQL API",
+  "owner": {
+    "name": "LightSource AI",
+    "email": "support@lightsource.ai"
+  },
+  "plugins": [
+    {
+      "name": "lightsource",
+      "description": "Run LightSource sourcing workflows: create and manage RFQs, run AI award optimization, sync items and BOMs, and manage suppliers. In the Claude desktop app, install it together with the LightSource desktop extension.",
+      "author": {
+        "name": "LightSource AI"
+      },
+      "category": "productivity",
+      "source": "./"
+    }
+  ]
+}
