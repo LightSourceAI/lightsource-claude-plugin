@@ -22,7 +22,7 @@ const path = require('path');
 const os = require('os');
 
 const SERVER_NAME = 'lightsource';
-const SERVER_VERSION = '1.0.0';
+const SERVER_VERSION = '0.1.0';
 const SUPPORTED_PROTOCOLS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const DEFAULT_PROTOCOL = '2025-06-18';
 const DEFAULT_ENDPOINT = 'https://api.lightsource.ai/graphql';
