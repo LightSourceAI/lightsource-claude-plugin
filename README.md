@@ -93,7 +93,7 @@ LIGHTSOURCE_MCP_DEBUG=1 ...      # log protocol traffic to stderr
 LIGHTSOURCE_API_ENDPOINT=...     # point at a staging API
 ```
 
-Pushing a tag like `v1.0.0` runs the tests and publishes `lightsource.mcpb` as a GitHub release. The tag must match the versions in `.claude-plugin/plugin.json` and `extension/manifest.json`.
+Pushing a tag like `v0.1.0` runs the tests and publishes `lightsource.mcpb` as a GitHub release. The tag must match the versions in `.claude-plugin/plugin.json` and `extension/manifest.json`.
 
 ## Support
 

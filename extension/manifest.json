@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "lightsource",
   "display_name": "LightSource",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Connects Claude to your LightSource account, so the LightSource plugin can run sourcing workflows in the Claude desktop app.",
   "long_description": "Runs the LightSource MCP server on your computer with the Claude desktop app's built-in Node. Your API key is stored in your OS keychain and sent only to the LightSource API, never to Claude.",
   "author": {
